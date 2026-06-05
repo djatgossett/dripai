@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "drip.ai",
+    "slug": "dripai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f0f0f"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.dripai.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f0f0f"
+      },
+      "package": "com.dripai.app"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "drip.ai needs access to your photos to upload your clothing items.",
+          "cameraPermission": "drip.ai needs your camera to snap your clothing items."
+        }
+      ]
+    ]
+  }
+}
